@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\219747\\projetos\\UsuarioMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25984498-F2CC-41AB-8798-C72B61AF3DAE}|UsuarioMVC\\UsuarioMVC.csproj|c:\\users\\219747\\projetos\\usuariomvc\\usuariomvc\\views\\home\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25984498-F2CC-41AB-8798-C72B61AF3DAE}|UsuarioMVC\\UsuarioMVC.csproj|solutionrelative:usuariomvc\\views\\home\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25984498-F2CC-41AB-8798-C72B61AF3DAE}|UsuarioMVC\\UsuarioMVC.csproj|c:\\users\\219747\\projetos\\usuariomvc\\usuariomvc\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25984498-F2CC-41AB-8798-C72B61AF3DAE}|UsuarioMVC\\UsuarioMVC.csproj|solutionrelative:usuariomvc\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25984498-F2CC-41AB-8798-C72B61AF3DAE}|UsuarioMVC\\UsuarioMVC.csproj|c:\\users\\219747\\projetos\\usuariomvc\\usuariomvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25984498-F2CC-41AB-8798-C72B61AF3DAE}|UsuarioMVC\\UsuarioMVC.csproj|solutionrelative:usuariomvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25984498-F2CC-41AB-8798-C72B61AF3DAE}|UsuarioMVC\\UsuarioMVC.csproj|c:\\users\\219747\\projetos\\usuariomvc\\usuariomvc\\views\\home\\listarusuarios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25984498-F2CC-41AB-8798-C72B61AF3DAE}|UsuarioMVC\\UsuarioMVC.csproj|solutionrelative:usuariomvc\\views\\home\\listarusuarios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Registrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\219747\\projetos\\UsuarioMVC\\UsuarioMVC\\Views\\Home\\Registrar.cshtml",
+              "RelativeDocumentMoniker": "UsuarioMVC\\Views\\Home\\Registrar.cshtml",
+              "ToolTip": "C:\\Users\\219747\\projetos\\UsuarioMVC\\UsuarioMVC\\Views\\Home\\Registrar.cshtml",
+              "RelativeToolTip": "UsuarioMVC\\Views\\Home\\Registrar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T00:11:00.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\219747\\projetos\\UsuarioMVC\\UsuarioMVC\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "UsuarioMVC\\Views\\Home\\Login.cshtml",
+              "ToolTip": "C:\\Users\\219747\\projetos\\UsuarioMVC\\UsuarioMVC\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "UsuarioMVC\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T00:09:53.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\219747\\projetos\\UsuarioMVC\\UsuarioMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "UsuarioMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\219747\\projetos\\UsuarioMVC\\UsuarioMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "UsuarioMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwCgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:32:44.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListarUsuarios.cshtml",
+              "DocumentMoniker": "C:\\Users\\219747\\projetos\\UsuarioMVC\\UsuarioMVC\\Views\\Home\\ListarUsuarios.cshtml",
+              "RelativeDocumentMoniker": "UsuarioMVC\\Views\\Home\\ListarUsuarios.cshtml",
+              "ToolTip": "C:\\Users\\219747\\projetos\\UsuarioMVC\\UsuarioMVC\\Views\\Home\\ListarUsuarios.cshtml",
+              "RelativeToolTip": "UsuarioMVC\\Views\\Home\\ListarUsuarios.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T23:52:09.778Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

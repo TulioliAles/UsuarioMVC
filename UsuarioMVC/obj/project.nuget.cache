@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "0fQZ7Rj+quA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\219747\\projetos\\UsuarioMVC\\UsuarioMVC\\UsuarioMVC.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\219747\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
